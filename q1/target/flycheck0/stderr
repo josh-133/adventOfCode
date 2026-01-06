@@ -1,0 +1,50 @@
+   0.003765833s  INFO prepare_target{force=false package_id=q1 v0.1.0 (/Users/Joshua/GitHub/adventOfCode/q1) target="q1"}: cargo::core::compiler::fingerprint: fingerprint error for q1 v0.1.0 (/Users/Joshua/GitHub/adventOfCode/q1)/Check { test: false }/TargetInner { name: "q1", doc: true, ..: with_path("/Users/Joshua/GitHub/adventOfCode/q1/src/main.rs", Edition2024) }
+   0.003782500s  INFO prepare_target{force=false package_id=q1 v0.1.0 (/Users/Joshua/GitHub/adventOfCode/q1) target="q1"}: cargo::core::compiler::fingerprint:     err: failed to read `/Users/Joshua/GitHub/adventOfCode/q1/target/debug/.fingerprint/q1-7de2e0c0061b1c9d/bin-q1`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: std::backtrace::Backtrace::create
+   1: cargo_util::paths::read_bytes
+   2: cargo_util::paths::read
+   3: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   4: cargo::core::compiler::fingerprint::prepare_target
+   5: cargo::core::compiler::compile
+   6: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   7: cargo::ops::cargo_compile::compile_ws
+   8: cargo::ops::cargo_compile::compile_with_exec
+   9: cargo::ops::cargo_compile::compile
+  10: cargo::commands::check::exec
+  11: <cargo::cli::Exec>::exec
+  12: cargo::main
+  13: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  14: std::rt::lang_start::<()>::{closure#0}
+  15: std::rt::lang_start_internal
+  16: _main
+   0.022017125s  INFO prepare_target{force=false package_id=q1 v0.1.0 (/Users/Joshua/GitHub/adventOfCode/q1) target="q1"}: cargo::core::compiler::fingerprint: fingerprint error for q1 v0.1.0 (/Users/Joshua/GitHub/adventOfCode/q1)/Check { test: true }/TargetInner { name: "q1", doc: true, ..: with_path("/Users/Joshua/GitHub/adventOfCode/q1/src/main.rs", Edition2024) }
+   0.022027666s  INFO prepare_target{force=false package_id=q1 v0.1.0 (/Users/Joshua/GitHub/adventOfCode/q1) target="q1"}: cargo::core::compiler::fingerprint:     err: failed to read `/Users/Joshua/GitHub/adventOfCode/q1/target/debug/.fingerprint/q1-bdb0ac7a2cf58255/test-bin-q1`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: std::backtrace::Backtrace::create
+   1: cargo_util::paths::read_bytes
+   2: cargo_util::paths::read
+   3: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   4: cargo::core::compiler::fingerprint::prepare_target
+   5: cargo::core::compiler::compile
+   6: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   7: cargo::ops::cargo_compile::compile_ws
+   8: cargo::ops::cargo_compile::compile_with_exec
+   9: cargo::ops::cargo_compile::compile
+  10: cargo::commands::check::exec
+  11: <cargo::cli::Exec>::exec
+  12: cargo::main
+  13: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  14: std::rt::lang_start::<()>::{closure#0}
+  15: std::rt::lang_start_internal
+  16: _main
+    Checking q1 v0.1.0 (/Users/Joshua/GitHub/adventOfCode/q1)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.22s
